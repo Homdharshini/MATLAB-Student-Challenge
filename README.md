@@ -37,6 +37,23 @@ This repository documents my learning progress, baseline assessment, and practic
 | Baseline assessment | In progress |
 | Environment setup | Pending |
 | Practice exercises | Pending |
+## Week 1 - Baseline Results
+
+### Python Basics
+- Print statement: Completed
+- Variables: Completed
+- Basic calculations: Completed
+- If-else condition: Completed
+
+### Data Literacy
+- Average calculation: 80
+- Maximum value: 80
+- Minimum value: 40
+
+### Learning Outcome
+Practised basic Python programming,
+logical conditions, and simple data analysis.
+
 
 ## Learning Outcomes
 To establish an initial skill benchmark and identify areas for improvement in programming, logic, and data analysis.
