@@ -13,3 +13,10 @@ b = 30
 
 print(a + b)
 print(a * b)
+
+age = 20
+
+if age >= 18:
+    print("Eligible")
+else:
+    print("Not eligible")
